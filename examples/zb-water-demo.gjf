@@ -1,0 +1,10 @@
+%chk=zb-water-demo.chk
+#p HF/STO-3G Opt
+
+Synthetic water demo for Zeal Bridge - practice only
+
+0 1
+O    0.000000    0.000000    0.000000
+H    0.835535    0.585048    0.000000
+H   -0.835535    0.585048    0.000000
+

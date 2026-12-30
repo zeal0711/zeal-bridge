@@ -1,0 +1,2 @@
+d1c19c5d98b55a375e0b7eae7fef0396a6310333386e0069c3947d3f965cd512  Zeal-Bridge-07-Windows-x64.zip
+2e025a50a38c94992d70903920fb28a818cab952c13d7fc884a2c2f85c585c8f  Zeal-Bridge-07-Third-Party-Sources.zip
